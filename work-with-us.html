@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work With Us - Ember Media</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">Ember Media</a>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="work-with-us.html" class="active">Work With Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Work With Us</h1>
+            <p>Partner with Ember to ignite your brand's potential through strategic marketing that blends creativity, data, and innovation to deliver measurable business growth.</p>
+        </div>
+    </section>
+
+    <!-- Work With Us Form Section -->
+    <section class="work-with-us-section">
+        <div class="container">
+            <div class="work-with-us-wrapper">
+                <div class="work-with-us-intro">
+                    <h2>Let's Create Something Extraordinary</h2>
+                    <p>We help ambitious brands scale by blending strategic creativity with data-driven insights to create marketing that delivers real business results. If you're looking for a strategic partner to navigate the complexities of modern marketing, let's talk.</p>
+                    <p>Fill out the form below and our team will review your inquiry. We typically respond within 24-48 hours to discuss how we can help transform your marketing.</p>
+                </div>
+
+                <div class="work-form-wrapper">
+                    <form class="work-form" id="workForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="companyWebsite">Company Website *</label>
+                                <input type="url" id="companyWebsite" name="companyWebsite" placeholder="https://" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="jobTitle">Job Title *</label>
+                                <input type="text" id="jobTitle" name="jobTitle" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="workEmail">Work Email *</label>
+                                <input type="email" id="workEmail" name="workEmail" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="region">Region *</label>
+                                <select id="region" name="region" required>
+                                    <option value="">Select region...</option>
+                                    <option value="north-america">North America</option>
+                                    <option value="south-america">South America</option>
+                                    <option value="europe">Europe</option>
+                                    <option value="asia-pacific">Asia Pacific</option>
+                                    <option value="middle-east">Middle East</option>
+                                    <option value="africa">Africa</option>
+                                    <option value="australia">Australia</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="inquiryCategory">Choose the category that best describes your inquiry *</label>
+                            <select id="inquiryCategory" name="inquiryCategory" required>
+                                <option value="">Select category...</option>
+                                <option value="social-media">Social Media Management</option>
+                                <option value="ai-automation">AI-Driven Marketing Automation</option>
+                                <option value="content">Content Creation</option>
+                                <option value="strategy">Marketing Strategy Consulting</option>
+                                <option value="ai-content">AI-Enhanced Content Generation</option>
+                                <option value="chatbots">Conversational AI & Chatbots</option>
+                                <option value="influencer">Micro-Influencer Campaigns</option>
+                                <option value="analytics">Performance Analytics & Optimization</option>
+                                <option value="multiple">Multiple Services</option>
+                                <option value="not-sure">Not Sure Yet - Let's Discuss</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="helpDescription">How can we help your brand? *</label>
+                            <textarea id="helpDescription" name="helpDescription" rows="5" required placeholder="Tell us about your marketing goals, challenges, or what you're hoping to achieve..."></textarea>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="marketingBudget">What's your annual marketing budget? *</label>
+                                <select id="marketingBudget" name="marketingBudget" required>
+                                    <option value="">Select budget range...</option>
+                                    <option value="under-25k">Under $25,000</option>
+                                    <option value="25k-50k">$25,000 - $50,000</option>
+                                    <option value="50k-100k">$50,000 - $100,000</option>
+                                    <option value="100k-250k">$100,000 - $250,000</option>
+                                    <option value="250k-500k">$250,000 - $500,000</option>
+                                    <option value="500k-1m">$500,000 - $1,000,000</option>
+                                    <option value="1m-plus">$1,000,000+</option>
+                                    <option value="prefer-not-to-say">Prefer not to say</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="hearAboutUs">How did you hear about us? *</label>
+                                <select id="hearAboutUs" name="hearAboutUs" required>
+                                    <option value="">Select option...</option>
+                                    <option value="google">Google Search</option>
+                                    <option value="social-media">Social Media</option>
+                                    <option value="referral">Referral / Word of Mouth</option>
+                                    <option value="linkedin">LinkedIn</option>
+                                    <option value="portfolio">Saw Your Portfolio / Case Studies</option>
+                                    <option value="industry-event">Industry Event / Conference</option>
+                                    <option value="podcast">Podcast</option>
+                                    <option value="blog">Blog / Article</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="newsletter" id="newsletter">
+                                <span>Yes, I'd like to receive marketing insights and updates from Ember Media</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large btn-full">Submit Inquiry</button>
+                        <p class="form-note">* Required fields. We respect your privacy and will never share your information.</p>
+                    </form>
+
+                    <div class="form-success" id="workFormSuccess" style="display: none;">
+                        <div class="success-icon">✓</div>
+                        <h3>Thank You for Your Interest!</h3>
+                        <p>We've received your inquiry and will review it carefully. Our team typically responds within 24-48 hours to discuss how we can help transform your marketing.</p>
+                        <p>In the meantime, feel free to explore our <a href="portfolio.html">portfolio</a> or learn more about our <a href="services.html">services</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Partner Section -->
+    <section class="why-partner-section">
+        <div class="container">
+            <h2 class="section-title">Why Partner With Ember</h2>
+            <div class="partner-benefits">
+                <div class="benefit-item">
+                    <h3>Strategic Focus</h3>
+                    <p>Every campaign is built on deep insights and strategic thinking, ensuring your marketing investments drive real business results.</p>
+                </div>
+                <div class="benefit-item">
+                    <h3>Data-Driven Creativity</h3>
+                    <p>We blend creative storytelling with advanced analytics and AI to create campaigns that both inspire and convert.</p>
+                </div>
+                <div class="benefit-item">
+                    <h3>Scalable Solutions</h3>
+                    <p>Whether you're a startup or established brand, our flexible approach grows with your business needs and goals.</p>
+                </div>
+                <div class="benefit-item">
+                    <h3>Transparent Partnership</h3>
+                    <p>Clear communication, honest reporting, and a collaborative approach ensure you always know what's happening and why.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Ember Media</h3>
+                    <p>Digital marketing solutions that deliver results.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="work-with-us.html">Work With Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#social-media">Social Media</a></li>
+                        <li><a href="services.html#ai-automation">AI Automation</a></li>
+                        <li><a href="services.html#content">Content Creation</a></li>
+                        <li><a href="services.html#consulting">Consulting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Get in Touch</h4>
+                    <p>Email: hello@embergmedia.com</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Ember Media. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Work With Us form handling
+        const workForm = document.getElementById('workForm');
+        const workFormSuccess = document.getElementById('workFormSuccess');
+
+        if (workForm) {
+            workForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const formData = new FormData(workForm);
+                const formObject = {};
+                formData.forEach((value, key) => {
+                    formObject[key] = value;
+                });
+
+                console.log('Work With Us form submitted:', formObject);
+
+                workForm.style.display = 'none';
+                if (workFormSuccess) {
+                    workFormSuccess.style.display = 'block';
+                }
+
+                setTimeout(() => {
+                    workForm.reset();
+                    workForm.style.display = 'block';
+                    if (workFormSuccess) {
+                        workFormSuccess.style.display = 'none';
+                    }
+                }, 10000);
+            });
+        }
+    </script>
+</body>
+</html>
+
